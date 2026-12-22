@@ -1,7 +1,7 @@
 # Pedro Palazón
 
-Desarrollador **backend Java / Spring Boot** en formación (DAM), también con Angular y C#/.NET.
-Me gusta construir aplicaciones completas: API, base de datos, Docker y CI.
+Developer **backend Java / Spring Boot**, también con Angular y C#/.NET.
+Soy curioso, me gusta crear soluciones reales y sigo formándome día a día.
 
 [LinkedIn](https://www.linkedin.com/in/pedro-palazon98/) | [pedro.palazalba@gmail.com](mailto:pedro.palazalba@gmail.com) | [CV](https://github.com/Zormorych/CV-Pedro-Palazon)
 
