@@ -1,7 +1,7 @@
 # Pedro Palazón
 
-Developer **backend Java / Spring Boot**, también con Angular y C#/.NET.
-Soy curioso, me gusta crear soluciones reales y sigo formándome día a día.
+**Backend Developer.** Soy curioso, me gusta crear soluciones reales y sigo formándome día a día.
+Tengo especial interés en Java y Spring Boot, y también he trabajado con Angular, C#/.NET y PHP.
 
 [LinkedIn](https://www.linkedin.com/in/pedro-palazon98/) | [pedro.palazalba@gmail.com](mailto:pedro.palazalba@gmail.com) | [CV](https://github.com/Zormorych/CV-Pedro-Palazon)
 
